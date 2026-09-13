@@ -3,5 +3,7 @@
     neovim
     tree-sitter # Binary
     ripgrep # For telescope
+    fd
+    cargo
   ];
 }
