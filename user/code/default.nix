@@ -1,4 +1,4 @@
-{pkgs, ...}: {
+{ pkgs, ... }: {
   imports = [
     ./languages
     ./git.nix
@@ -8,7 +8,7 @@
     # Languages
     clang
     lua
-    python311
+    python314
 
     # Tools
     ninja
@@ -18,11 +18,13 @@
     # Lsp
     clang-tools
     nil
+    statix
     lua-language-server
     bash-language-server
     shellcheck
     pyright
     marksman
+    markdownlint-cli2
 
     # Formatters
     stylua
