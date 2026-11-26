@@ -10,10 +10,4 @@
       lightdm.enable = true;
     };
   };
-
-  # Set dark theme for GTK and QT applications globally
-  environment.variables = {
-    GTK_THEME = "Adwaita:dark";
-    QT_QPA_PLATFORMTHEME = "qt5ct";
-  };
 }
