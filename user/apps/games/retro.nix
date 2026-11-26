@@ -18,6 +18,7 @@
 in {
   home.packages = with pkgs; [
     mame-tools
+    cemu
 
     (withNvidiaOffload pcsx2)
     (withNvidiaOffload parallel-launcher)
