@@ -3,9 +3,8 @@
   config,
   ...
 }: {
-  options.hardware.intelEnable = lib.mkEnableOption "NVIDIA GPU support";
-
-  config = lib.mkIf config.hardware.nvidiaEnable {
+  options.hardware.intelEnable = lib.mkEnableOption "Intel CPU support";
+  config = lib.mkIf config.hardware.intelEnable {
     services.thermald.enable = true;
   };
 }

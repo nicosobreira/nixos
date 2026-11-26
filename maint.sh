@@ -44,7 +44,7 @@ EOF
 
 function clean()
 {
-    sudo nix-collect-garbage --delete-older-than 4d
+    sudo nix-collect-garbage --delete-older-than 7d
 }
 
 function rebuild()

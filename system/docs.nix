@@ -1,6 +1,6 @@
 {pkgs, ...}: {
   documentation = {
-    enable = true;
+    enable = false;
     dev.enable = true;
     man.enable = true;
   };
