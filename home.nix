@@ -5,6 +5,8 @@
   programs.home-manager.enable = true;
 
   imports = [
+    ./system/utils/nvidia-offload.nix
+
     ./user/code
     ./user/apps
     ./user/shell
@@ -18,7 +20,6 @@
     ./user/terminal/${userSettings.terminal}.nix
     ./user/browser/${userSettings.browser}.nix
     ./user/browser/brave.nix
-    ./user/utils/nvidia-offload.nix
   ];
 
   home.sessionVariables = {
