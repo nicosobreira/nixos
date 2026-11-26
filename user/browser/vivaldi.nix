@@ -1,13 +1,4 @@
-{
-  lib,
-  pkgs,
-  ...
-}: {
-  nixpkgs.config.allowUnfreePredicate = pkg:
-    builtins.elem (lib.getName pkg) [
-      "vivaldi"
-    ];
-
+{pkgs, ...}: {
   home.packages = with pkgs; [
     vivaldi
   ];
