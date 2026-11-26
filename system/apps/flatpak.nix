@@ -2,7 +2,7 @@
   xdg.portal.enable = true;
 
   xdg.portal.config = {
-    commom = {
+    common = {
       default = [
         "gtk"
       ];
