@@ -12,5 +12,6 @@
     tmux
 
     htop
+    aria2
   ];
 }
