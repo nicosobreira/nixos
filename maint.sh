@@ -21,7 +21,7 @@ error()
 
 function get_script_path()
 {
-    (cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+    readlink -f "${BASH_SOURCE[0]}"
 }
 
 # ---------------------------------------------
@@ -55,7 +55,7 @@ function rebuild()
 function update()
 {
     pushd "$(get_script_path)" &> /dev/null;
-    sudo nix flake update
+    nix flake update
     popd &> /dev/null;
 }
 
