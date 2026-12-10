@@ -8,6 +8,9 @@
       "networkmanager"
       "wheel" # Enable ‘sudo’ for the user.
       "storage"
+
+      "dialout" # For arduino
+      "tty"
     ];
   };
 

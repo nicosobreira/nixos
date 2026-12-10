@@ -12,6 +12,7 @@
     gnutar
     unrar
     p7zip
+    arduino-ide
   ];
 
   services.fstrim.enable = true;
