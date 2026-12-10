@@ -18,7 +18,10 @@
 in {
   home.packages = with pkgs; [
     mame-tools
-    cemu
+
+    (withNvidiaOffload cemu)
+
+    (withNvidiaOffload dolphin-emu)
 
     (withNvidiaOffload pcsx2)
     (withNvidiaOffload parallel-launcher)
