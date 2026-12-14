@@ -12,5 +12,6 @@
     libqalculate
 
     loupe # Image viewer
+    krita
   ];
 }
