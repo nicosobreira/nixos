@@ -19,6 +19,8 @@
     (extension "competitive-companion" "{74e326aa-c645-4495-9287-b6febc5565a7}")
     (extension "youtube-recommended-videos" "myallychou@gmail.com")
     (extension "darkreader" "addon@darkreader.org")
+
+    (extension "corretor" "pt-BR@dictionaries.addons.mozilla.org")
   ];
 in {
   home.packages = [
