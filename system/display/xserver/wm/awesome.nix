@@ -3,10 +3,7 @@
     ./../utils/clipboard.nix
   ];
 
-  services.xserver.windowManager.awesome = {
-    enable = true;
-    noArgb = true;
-  };
+  services.xserver.windowManager.awesome. enable = true;
 
   environment.systemPackages = with pkgs; [
     flameshot
