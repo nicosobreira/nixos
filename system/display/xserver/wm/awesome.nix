@@ -11,8 +11,6 @@
     wireplumber # `wpctl`
     pwvucontrol # Audio mixer
     brightnessctl
-
-    nerd-fonts.caskaydia-cove
   ];
 
   environment.pathsToLink = ["/share/awesome"];
