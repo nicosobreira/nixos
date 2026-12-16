@@ -18,11 +18,11 @@
     fonts = {
       sansSerif = {
         name = "Ubuntu";
-        package = pkgs.nerd-fonts.ubuntu;
+        package = pkgs.ubuntu-classic;
       };
       serif = {
-        name = "Ubuntu Serif";
-        package = pkgs.nerd-fonts.ubuntu;
+        name = "Noto Serif";
+        package = pkgs.noto-fonts;
       };
       monospace = {
         name = userSettings.monoFont;
@@ -35,8 +35,8 @@
     };
 
     fonts.sizes = {
-      applications = 10;
-      terminal = 9;
+      applications = 12;
+      terminal = 12;
       desktop = 12;
       popups = 12;
     };

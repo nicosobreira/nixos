@@ -21,7 +21,7 @@ error()
 
 function get_script_path()
 {
-    readlink -f "${BASH_SOURCE[0]}"
+    dirname "$(readlink -f "${BASH_SOURCE[0]}")"
 }
 
 # ---------------------------------------------

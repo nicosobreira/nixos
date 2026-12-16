@@ -1,6 +1,6 @@
 {...}: {
   imports = [
-    ./latex.nix
+    # ./latex.nix
     ./web.nix
   ];
 }
